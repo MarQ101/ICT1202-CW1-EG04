@@ -1,0 +1,11 @@
+INPUT                  | PROCESS                        | OUTPUT
+-----------------------|--------------------------------|-----------------
+pass (1 = yes, 0 = no) | Check inputs are valid         | Trip fare
+km (1 to 40)           | fare = km x 800                | Waiting charge
+wait (0 to 60 min)     | charge from waiting band       | Total to pay
+                       | total = fare + charge          | or rejection
+
+RULES
+Pass holder: pays nothing (km and wait not asked)
+Waiting: 0-5 min = 0, 6-15 = 1000, 16-30 = 2000, 31-60 = 3500
+
