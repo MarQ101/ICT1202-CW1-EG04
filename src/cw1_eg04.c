@@ -13,3 +13,11 @@ int main(void)
     int fare = 0, charge = 0, total;
     char enter;
 
+ printf("BODA-BODA FARE CALCULATOR\n");
+    printf("Victoria Boda-Boda Stage - Group EG04\n\n");
+
+    printf("Monthly pass holder (1 = yes, 0 = no): ");
+    if (scanf("%3d%c", &pass, &enter) != 2 || enter != '\n' || pass < 0 || pass > 1)
+    {
+        printf("Rejected: Monthly pass holder must be 1 or 0.\n");
+        return 1;sss
