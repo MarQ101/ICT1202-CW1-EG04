@@ -20,4 +20,13 @@ int main(void)
     if (scanf("%3d%c", &pass, &enter) != 2 || enter != '\n' || pass < 0 || pass > 1)
     {
         printf("Rejected: Monthly pass holder must be 1 or 0.\n");
-        return 1;sss
+        return 1;
+}
+
+  if (pass==0)
+{
+  printf("Distance (km): ");
+  if (scanf("%3d%c", &km, &enter) !=2 || enter != '\n' || km < MIN_KM || km > MAX_KM)
+{
+   printf("Rejected: Distance must be a whole number from 1 to 40 km. \n");
+   return 1;
