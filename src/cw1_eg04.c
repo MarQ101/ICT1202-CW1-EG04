@@ -30,3 +30,23 @@ int main(void)
 {
    printf("Rejected: Distance must be a whole number from 1 to 40 km. \n");
    return 1;
+   
+ }
+
+        printf("Waiting time (minutes): ");
+        if (scanf("%3d%c", &wait, &enter) != 2 || enter != '\n' || wait < MIN_WAIT || wait > MAX_WAIT)
+        {
+            printf("Rejected: Waiting time must be a whole number from 0 to 60 minutes.\n");
+            return 1;
+        }
+
+        fare  = km * RATE_PER_KM;
+
+        if (wait > MEDIUM_LIMIT)
+            charge = WAIT_LONG;
+        else if (wait > SHORT_LIMIT)
+            charge = WAIT_MEDIUM;
+        else if (wait > FREE_LIMIT)
+            charge = WAIT_SHORT;
+    }
+    total = fare + charge;
